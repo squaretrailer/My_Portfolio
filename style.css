@@ -1,0 +1,243 @@
+/* Universal Reset */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: antiquewhite;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navbar */
+nav {
+  background-color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.branding {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo {
+  height: 40px;
+}
+
+.site-name {
+  font-family: "Italianno", cursive;
+  font-size: 25px;
+  color: beige;
+}
+
+.github-link {
+  font-size: 22px;
+  color: brown;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.github-link:hover {
+  color: #ffd700;
+}
+
+nav ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+nav ul li a {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  color: beige;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffd700;
+}
+
+/* Hero Section */
+.home-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+}
+
+.home-text h3 {
+  font-family: "Raleway", sans-serif;
+  font-size: 22px;
+  color: #444;
+}
+
+.home-text h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.home-text p {
+  font-size: 18px;
+  color: #555;
+}
+
+.home-img img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+/* About Section */
+.about-me {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  background-color: #fff;
+}
+
+.about-text {
+  max-width: 50%;
+}
+
+.about-text h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.about-text p {
+  font-size: 18px;
+  color: #333;
+}
+
+.about-img img {
+  width: 300px;
+  border-radius: 8px;
+}
+.cv-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #333;
+  color: beige;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.cv-btn:hover {
+  background-color: #ffd700;
+  color: #333;
+}
+/* Hobbies Section */
+.hobbies {
+  padding: 60px;
+  background-color: #f9f9f9;
+}
+
+.hobbies h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.hobbies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.hobby-card {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.hobby-card img {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.hobby-card p {
+  font-size: 16px;
+  color: #444;
+}
+
+.hobby-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Projects Section */
+.projects {
+  padding: 60px;
+  background-color: #fff;
+}
+
+.projects h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.project-card h3 {
+  color: beige;
+  margin-bottom: 10px;
+}
+
+.project-card a {
+  color: #ffd700;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.project-card a:hover {
+  color: #fff;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+  background-color: #333;
+  color: beige;
+  text-align: center;
+  padding: 20px;
+}
+
+footer h2 {
+  margin-bottom: 15px;
+}
+
+footer img {
+  width: 100px;
+  margin-bottom: 10px;
+}
