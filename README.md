@@ -45,7 +45,7 @@ Here are some of the projects featured in my portfolio:
 
 ---
 
-## 📂 Structure
+## Structure
 - `index.html` → Main portfolio page  
 - `style.css` → Styling and layout  
 - `images/` → Project and personal images  
